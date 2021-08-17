@@ -26,6 +26,7 @@ The issue wrangler will use the [Issue triage board](https://github.com/vector-i
   * [S‑Critical and P‑Medium](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AP-Medium+)
   * [S‑Major and P‑High](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Major+label%3AP-Medium+)
   * Defects with other labels which have been agreed by the team as being high priority
+* If possible, confirm that the issue is reproducible
 
 ## Prioritisation
 
