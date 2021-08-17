@@ -47,4 +47,28 @@ Note that scores correspond to the impact of the label. Combinations with a scor
 | S‑Critical and P‑High<br />S‑Critical and P‑Medium<br />S‑Major and P‑High | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
 | S‑Critical and P‑Low<br />S‑Major and P‑Medium<br />S‑Minor and P‑High     | P2        | When all the highest priority bugs are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
 | S‑Major and P‑Low<br />S‑Minor and P‑Medium<br />S‑Tolerable and P‑High    | P3        | These issues are wishful thinking for now. We hope to get to them one day, but they are low priority. There are likely to be some good new contributor issues in here. |
-| S‑Minor and P‑Low<br />S‑Tolerable&nbsp;and&nbsp;P‑Medium<br />S‑Minor and P‑Low     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.                                                   
+| S‑Minor and P‑Low<br />S‑Tolerable&nbsp;and&nbsp;P‑Medium<br />S‑Minor and P‑Low     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.|
+
+## Handling X-Needs-Info
+
+Issues need sufficient information in them to be reproducible and therefore for developers to be able to fix them.
+
+### Issues filed using GitHub bot in Matrix rooms
+These issues are usually either personal notes or reminders or trackers for ongoing work.
+
+This should be automated and done by a bot in the future (and by issue wrangler for now):
+* Comment with “This needs more detail to be useful to other developers, assigning to issue author to update with more info or fix” and assign to developer
+* Label with X-Needs-Info and revisit a long way down the line later
+
+This part cannot be automated easily so will continue to be done manually for now:
+* Update with more information if it’s obvious to you what the issue is about and that it’s not a personal note, and comment asking the developer to include more information next time.
+* Label with any labels that you can, especially A-* labels
+* Revisit issues and close them if they have been open for a long time
+
+### Issues filed by external contributors
+* Label with X-Needs-Info, comment with “`@<username>` Thank you for opening an issue. Unfortunately there is not enough information there for me to be able to reproduce it. Please update the description with steps/screenshots/video/more details so our developers can have a look at it.” and revisit in a week
+* If no update in a week, try to reproduce and update the description.
+* If you can’t reproduce because you don’t have the right setup, label with X-Cannot-Reproduce, comment with “`@<username>` Unfortunately I cannot reproduce your issue. Please update your issue with more information. If we don’t hear back from you in a week, we will close the issue as we need to be able to reproduce it before we can fix it.” and leave it open for at least another week
+* If you can’t reproduce with the right setup (to the best of your knowledge), then tag with  X-Cannot-Reproduce and close with a “Thank you for opening an issue. Unfortunately I wasn’t able to reproduce it. If you keep experiencing this defect, please update your description with steps/screenshots/video/more details and add a comment with `@<your own username>` to let me know that it’s ready to be reopened.”
+
+See [comment templates for more details](https://github.com/vector-im/element-web/wiki/comment-templates)
