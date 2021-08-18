@@ -19,6 +19,7 @@ The issue wrangler will use the [Issue triage board](https://github.com/vector-i
 * Update new issue description and titles as needed to be useful
 * Review any issues wrangled by community members since their last review
 * Review any issues updated with more information
+* Check for duplicates and close the new issue, mentioning the duplicate issue so progress can be tracked in the original issue.  Older issue should only be closed in preference to newer issue if the newer issue has more detail and relevant discussion.
 * Refer issues to Engineering and Product Managers if priority is uncertain post-triage
 * Move priority defects to the priority bug column on [the web app team project board](https://github.com/vector-im/element-web/projects/11). These are defects labelled with:
   * [A11y and S-Critical](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AA11y)
