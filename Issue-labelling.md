@@ -13,22 +13,21 @@ We strive to completely cover all applicable issues with these core labels:
    * __[T-Other](https://github.com/vector-im/element-web/labels/T-Other):__
      Questions, user support, anything else
 
-2. __Severity__ — All issues labeled `T-Defect` are also assigned a severity:
+2. __Severity__ — Only issues labelled `T-Defect` are also assigned a severity:
    * __[S-Critical](https://github.com/vector-im/element-web/labels/S-Critical):__
-     Prevents work, causes data loss, affects many users, and/or has no
-     workaround
+     Prevents work, causes data loss and/or has no workaround
    * __[S-Major](https://github.com/vector-im/element-web/labels/S-Major):__
-     Severely degrades major functionality or product features, with no
-     satisfactory workaround
+     Severely degrades major functionality or product features, with no satisfactory
+     workaround
    * __[S-Minor](https://github.com/vector-im/element-web/labels/S-Minor):__
-     Impairs non-critical functionality, or suitable workarounds exist
+     Impairs non-critical functionality or suitable workarounds exist
    * __[S-Tolerable](https://github.com/vector-im/element-web/labels/S-Tolerable):__
-     Purely cosmetic or low / no impact to users
+     Low/no impact on users
 
-3. __Prevalence__ — All issues labeled `T-Defect` are also assigned a prevalence:
-   * __[P-High](https://github.com/vector-im/element-web/labels/P-High):__ Affects most users regularly or impacts most users' first experience (e.g. registration) 
-   * __[P-Medium](https://github.com/vector-im/element-web/labels/P-Medium):__ Affects some users regularly or most users rarely
-   * __[P-Low](https://github.com/vector-im/element-web/labels/P-Low):__ Most users are unlikely to come across this or it is a corner case
+3. __Occurrence__ — All issues labelled `T-Defect` are also assigned a prevalence:
+   * __[O-Frequent](https://github.com/vector-im/element-web/labels/O-Frequent):__ Affects or can be seen by most users regularly or impacts most users' first experience (e.g. registration) 
+   * __[O-Intermediate](https://github.com/vector-im/element-web/labels/O-Intermediate):__ Affects or can be seen by some users regularly or most users rarely
+   * __[O-Low](https://github.com/vector-im/element-web/labels/O-Low):__ Most users are unlikely to come across this or unexpected workflow
  
    This label may also be used for other types of issues.
 
