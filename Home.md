@@ -1,6 +1,5 @@
-Welcome to the element-web wiki!
+Welcome to the element-web wiki! You can find processes and useful information here.
 
-This is an experimental area, here be dragons :dragon:  Enter at your own risk!
 
 ## Issue triage
 
