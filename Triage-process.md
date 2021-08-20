@@ -12,7 +12,7 @@ The issue wrangler role rotates between developers on the team every week. The r
 The issue wrangler will use the [Issue triage board](https://github.com/vector-im/element-web/projects/27) to:
 *  Label new issues with:
   * One T-* label (usually [T-enhancement](https://github.com/vector-im/element-web/labels/T-Enhancement) or [T-Defect](https://github.com/vector-im/element-web/labels/T-Defect))
-  * One P-* label 
+  * One O-* label 
   * One S-* label for issues labelled T-Defect
   * X-* and A-* labels as needed
 * Request more information as needed on new issues
@@ -23,17 +23,17 @@ The issue wrangler will use the [Issue triage board](https://github.com/vector-i
 * Refer issues to Engineering and Product Managers if priority is uncertain post-triage
 * Move priority defects to the priority bug column on [the web app team project board](https://github.com/vector-im/element-web/projects/11). These are defects labelled with:
   * [A11y and S-Critical](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AA11y)
-  * [S‑Critical and P‑High](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AP-High)
-  * [S‑Critical and P‑Medium](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AP-Medium+)
-  * [S‑Major and P‑High](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Major+label%3AP-Medium+)
+  * [S‑Critical and O-Frequent](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Frequent)
+  * [S‑Critical and O-Intermediate](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Intermediate+)
+  * [S‑Major and O-Frequent](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Major+label%3AO-Frequent+)
   * Defects with other labels which have been agreed by the team as being high priority
 * If possible, confirm that the issue is reproducible
 
 ## Prioritisation
 
-Priority was defined as a subjective feel for how important the issue is. Issue priority is, in fact, made up of a number of criteria such as risk, cost, impact, prevalence and severity. To keep the process simple, we use prevalence and severity to create a basic risk assessment matrix to use objective criteria to ease primary prioritisation.
+Priority was defined as a subjective feel for how important the issue is. Issue priority is, in fact, made up of a number of criteria such as risk, cost, impact, occurrence and severity. To keep the process simple, we use occurrence and severity to create a basic risk assessment matrix to use objective criteria to ease primary prioritisation.
 
-|                    | Prevalence (score) |   3  |    2   |  1  |
+|                    | Occurrence (score) |   3  |    2   |  1  |
 |--------------------|:------------------:|:----:|:------:|:---:|
 |**Severity (score)**|                    | High | Medium | Low |
 |        **4**       |      Critical      |  12  |    8   |  4  |
@@ -45,10 +45,10 @@ Note that scores correspond to the impact of the label. Combinations with a scor
 
 | Labels    | Equivalent priority | What it means |
 | ----------- | ----------- | ----------- |
-| S‑Critical and P‑High<br />S‑Critical and P‑Medium<br />S‑Major and P‑High | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
-| S‑Critical and P‑Low<br />S‑Major and P‑Medium<br />S‑Minor and P‑High     | P2        | When all the highest priority bugs are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
-| S‑Major and P‑Low<br />S‑Minor and P‑Medium<br />S‑Tolerable and P‑High    | P3        | These issues are wishful thinking for now. We hope to get to them one day, but they are low priority. There are likely to be some good new contributor issues in here. |
-| S‑Minor and P‑Low<br />S‑Tolerable&nbsp;and&nbsp;P‑Medium<br />S‑Minor and P‑Low     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.|
+| S‑Critical and O-Frequent<br />S‑Critical and O-Intermediate<br />S‑Major and O-Frequent | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
+| S‑Critical and O-Low<br />S‑Major and O-Intermediate<br />S‑Minor and O-Frequent     | P2        | When all the highest priority bugs are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
+| S‑Major and O‑Low<br />S‑Minor and O-Intermediate<br />S‑Tolerable and O-Frequent    | P3        | These issues are wishful thinking for now. We hope to get to them one day, but they are low priority. There are likely to be some good new contributor issues in here. |
+| S‑Minor and O‑Low<br />S‑Tolerable&nbsp;and&nbsp;O‑Intermediate<br />S‑Minor and O‑Low     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.|
 
 ## Handling X-Needs-Info
 
