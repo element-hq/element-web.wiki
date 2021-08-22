@@ -33,13 +33,13 @@ The issue wrangler will use the [Issue triage board](https://github.com/vector-i
 
 Priority was defined as a subjective feel for how important the issue is. Issue priority is, in fact, made up of a number of criteria such as risk, cost, impact, occurrence and severity. To keep the process simple, we use occurrence and severity to create a basic risk assessment matrix to use objective criteria to ease primary prioritisation.
 
-|                    | Occurrence (score) |   3  |    2   |  1  |
-|--------------------|:------------------:|:----:|:------:|:---:|
-|**Severity (score)**|                    | High | Medium | Low |
-|        **4**       |      Critical      |  12  |    8   |  4  |
-|        **3**       |        Major       |   9  |    6   |  3  |
-|        **2**       |        Minor       |   6  |    4   |  2  |
-|        **1**       |      Tolerable     |   3  |    2   |  1  |
+|              | **Occurrence** | Frequent | Intermediate | Low |
+| ------------ | :------------: | :------: | :----------: | :-: |
+| **Severity** | *Score*        | *3*      | *2*          | *1* |
+| Critical     | *4*            | 12       | 8            | 4   |
+| Major        | *3*            | 9        | 6            | 3   |
+| Minor        | *2*            | 6        | 4            | 2   |
+| Tolerable    | *1*            | 3        | 2            | 1   |
 
 Note that scores correspond to the impact of the label. Combinations with a score of 8-12 will be prioritised for picking up by the team in the first instance because they are the most visible with the severest effect on the users. These defects will be added to the “Priority bugs” column for developers to pick out as needed.
 
