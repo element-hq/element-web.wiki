@@ -35,7 +35,7 @@ Priority was defined as a subjective feel for how important the issue is. Issue 
 
 |                    | Occurrence (score) |   3  |    2   |  1  |
 |--------------------|:------------------:|:----:|:------:|:---:|
-|**Severity (score)**|                    | High | Medium | Low |
+|**Severity (score)**|                    | Frequent | Intermediate | Low |
 |        **4**       |      Critical      |  12  |    8   |  4  |
 |        **3**       |        Major       |   9  |    6   |  3  |
 |        **2**       |        Minor       |   6  |    4   |  2  |
