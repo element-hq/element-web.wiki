@@ -12,8 +12,8 @@ The issue wrangler role rotates between developers on the team every week. The r
 The issue wrangler will use the [Issue triage board](https://github.com/vector-im/element-web/projects/27) to:
 *  Label new issues with:
   * One T-* label (usually [T-enhancement](https://github.com/vector-im/element-web/labels/T-Enhancement) or [T-Defect](https://github.com/vector-im/element-web/labels/T-Defect))
-  * One O-* label 
-  * One S-* label for issues labelled T-Defect
+  * One O-* label and the reasoning for it unless explicitly clear
+  * One S-* label for issues labelled T-Defect and the reasoning for it unless explicitly clear
   * X-* and A-* labels as needed
 * Request more information as needed on new issues
 * Update new issue description and titles as needed to be useful
