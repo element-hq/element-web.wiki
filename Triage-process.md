@@ -21,12 +21,13 @@ The issue wrangler will use the [Issue triage board](https://github.com/vector-i
 * Review any issues updated with more information
 * Check for duplicates and close the new issue, mentioning the duplicate issue so progress can be tracked in the original issue.  Older issue should only be closed in preference to newer issue if the newer issue has more detail and relevant discussion.
 * Refer issues to Engineering and Product Managers if priority is uncertain post-triage
-* Move priority defects to the priority bug column on [the web app team project board](https://github.com/vector-im/element-web/projects/11). These are defects labelled with:
+* Priority issues will automatically be moved to the P1 column on [the web app Team project board](https://github.com/vector-im/element-web/projects/11). These are defects labelled with:
   * [A11y and S-Critical](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AA11y)
   * [S‑Critical and O-Frequent](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Frequent)
   * [S‑Critical and O-Intermediate](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Intermediate+)
   * [S‑Major and O-Frequent](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Major+label%3AO-Frequent+)
   * Defects with other labels which have been agreed by the team as being high priority
+  * Issues which do not fulfil the criteria for priority focus should not be added to the Web App Team's board
 * If possible, confirm that the issue is reproducible
 
 ## Prioritisation
@@ -41,12 +42,12 @@ Priority was defined as a subjective feel for how important the issue is. Issue 
 |        **2**       |        Minor       |   6  |    4   |  2  |
 |        **1**       |      Tolerable     |   3  |    2   |  1  |
 
-Note that scores correspond to the impact of the label. Combinations with a score of 8-12 will be prioritised for picking up by the team in the first instance because they are the most visible with the severest effect on the users. These defects will be added to the “Priority bugs” column for developers to pick out as needed.
+Note that scores correspond to the impact of the label. Combinations with a score of 8-12 will be prioritised for picking up by the team in the first instance because they are the most visible with the severest effect on the users. These defects will be added to the “P1” column for developers to pick out as needed.
 
 | Labels    | Equivalent priority | What it means |
 | ----------- | ----------- | ----------- |
 | S‑Critical and O-Frequent<br />S‑Critical and O-Intermediate<br />S‑Major and O-Frequent | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
-| S‑Critical and O-Low<br />S‑Major and O-Intermediate<br />S‑Minor and O-Frequent     | P2        | When all the highest priority bugs are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
+| S‑Critical and O-Low<br />S‑Major and O-Intermediate<br />S‑Minor and O-Frequent     | P2        | When all the highest priority issues are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
 | S‑Major and O‑Low<br />S‑Minor and O-Intermediate<br />S‑Tolerable and O-Frequent    | P3        | These issues are wishful thinking for now. We hope to get to them one day, but they are low priority. There are likely to be some good new contributor issues in here. |
 | S‑Minor and O‑Low<br />S‑Tolerable&nbsp;and&nbsp;O‑Intermediate<br />S‑Minor and O‑Low     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.|
 
