@@ -33,6 +33,10 @@ On most Linux builds, Element doesn't include debug symbols, which means it's st
 
 It's possible to make an unstripped build which includes those symbols; how to do this varies according to which package you're using. See [here](https://github.com/vector-im/element-web/issues/20926#issuecomment-1040125668) for some suggestions on how to accomplish this on Arch Linux.
 
+### Windows
 
+Windows generates crash dump files which you can send to an Element maintainer for analysis. These files contain an image of what you've been doing in Element, so this only a sensible option if you're not concerned about the privacy of your data.
+
+The crash dump file will be located in `%LOCALAPPDATA%\CrashDumps` on your system. [This article](https://felixrieseberg.com/debugging-electron-apps-on-windows/) has more details.
 
 
