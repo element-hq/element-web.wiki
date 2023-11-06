@@ -21,32 +21,52 @@ Open Console.app (in Applications -> Utilities) and go to Crash Reports. You sho
 
 It depends on your system. The overall idea is 
 
-1. Configure your system to produce a "core dump" when Element crashes
-2. Open the core dump in `gdb`, run `bt`, and copy and paste the results.
+1. Configure your system to produce a "core dump" when Element crashes.
+2. Download debug symbols for Electron.
+3. Open the core dump in `gdb`, run `bt`, and copy and paste the results.
 
-- Arch: https://wiki.archlinux.org/title/Core_dump#Examining_a_core_dump
-- Ubuntu: https://askubuntu.com/questions/966407/where-do-i-find-the-core-dump-in-ubuntu-16-04lts#:~:text=In%20Ubuntu%20the%20core%20dumps,or%20sudo%20service%20apport%20start%20.
+#### Obtaining debug symbols
 
-#### Ubuntu 22.04 LTS
+The easiest way to obtain the debug symbols for Electron is to download them from https://github.com/electron/electron/releases. You will need to figure out which version of Electron is in use, which you can do with something like:
 
-With these instructions you can retrieve the stack trace after a crash. Tested on Ubuntu 22.04 LTS:
+```sh
+strings /opt/Element-Nightly/element-desktop-nightly | awk '/^Chrome\/[0-9.]* Electron\/(.*)/ { print $2 }'
+```
 
-- Search for `electron@` within [`yarn.lock`](https://github.com/vector-im/element-desktop/blob/develop/yarn.lock) in the Element Desktop repo
-- Note the version, e.g. `version "24.3.1"`
-- Download the debug build for the same version from [here](https://github.com/electron/electron/releases/)
-- Extract the contents of `debug` from the archive to `/opt/Element` (or `/opt/Element-Nightly` for the nightly version)
-- If Element crashes let the system create a crash report
-- Open a terminal
-- Go to `/var/crash`
-- Run `apport-unpack _opt_Element-Nightly_element-desktop-nightly.1000.crash /tmp/elecrash`
-- `cd /tmp/elecrash`
-- The stacktrace is located in the `Stacktrace` file there
+... which should result in something like `Electron/27.0.2`.
 
-#### Debug builds
+Once you have the Electron version, go to `https://github.com/electron/electron/releases/tag/v<version>`, and download the file named `electron-v<version>-linux-<platform>-debug.zip`. Unzip it, and place the *contents* of the `debug` directory in `/opt/Element-Nightly` (or `/opt/Element` if you are using the release version). You should end up with a file called `/opt/Element-Nightly/electron.debug` (or `/opt/Element/electron.debug`).
 
-On most Linux builds, Element doesn't include debug symbols, which means it's still quite hard to tell what's going on - the crash dump won't contain the names of functions that the program is in, just which libraries are being used. 
+You can then open your coredump in gdb with something like:
 
-It's possible to make an unstripped build which includes those symbols; how to do this varies according to which package you're using. See [here](https://github.com/vector-im/element-web/issues/20926#issuecomment-1040125668) for some suggestions on how to accomplish this on Arch Linux.
+```sh
+gdb /opt/Element-Nightly/element-desktop-nightly /path/to/core.dump
+```
+
+Then type `bt<enter>` to produce a stack trace.
+
+If, when you run `gdb`, you see:
+
+```
+warning: the debug information found in "/opt/Element-Nightly/electron.debug" does not match "/opt/Element-Nightly/element-desktop-nightly" (CRC mismatch).
+```
+... then you probably downloaded the debug symbols for the wrong version of Electron.
+
+
+
+#### Enabling/finding core dumps
+
+##### Ubuntu
+
+Ubuntu normally writes crash files to `/var/crash`. To extract the contents, do something like: `apport-unpack _opt_Element-Nightly_element-desktop-nightly.1000.crash /tmp/elecrash`.
+
+If the debug symbols are present *before* the crash occurs, the crash report will include things like a `Stacktrace`. Otherwise you can oepn the core dump with `
+
+See also https://askubuntu.com/questions/966407/where-do-i-find-the-core-dump-in-ubuntu-16-04lts#:~:text=In%20Ubuntu%20the%20core%20dumps,or%20sudo%20service%20apport%20start%20.
+
+##### Arch
+
+See https://wiki.archlinux.org/title/Core_dump#Examining_a_core_dump
 
 ### Windows
 
