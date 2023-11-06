@@ -35,7 +35,7 @@ strings /opt/Element-Nightly/element-desktop-nightly | awk '/^Chrome\/[0-9.]* El
 
 ... which should result in something like `Electron/27.0.2`.
 
-Once you have the Electron version, go to `https://github.com/electron/electron/releases/tag/v<version>`, and download the file named `electron-v<version>-linux-<platform>-debug.zip`. Unzip it, and place the *contents* of the `debug` directory in `/opt/Element-Nightly` (or `/opt/Element` if you are using the release version). You should end up with a file called `/opt/Element-Nightly/electron.debug` (or `/opt/Element/electron.debug`).
+Once you have the Electron version, go to `https://github.com/electron/electron/releases/tag/v<version>`, and download the file named `electron-v<version>-linux-<platform>-debug.zip`. Unzip it, and copy the `electron.debug` file from the `debug` directory to `/opt/Element-Nightly` (or `/opt/Element` if you are using the release version).
 
 You can then open your coredump in gdb with something like:
 
