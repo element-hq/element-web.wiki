@@ -60,7 +60,7 @@ warning: the debug information found in "/opt/Element-Nightly/electron.debug" do
 
 Ubuntu normally writes crash files to `/var/crash`. To extract the contents, do something like: `apport-unpack _opt_Element-Nightly_element-desktop-nightly.1000.crash /tmp/elecrash`.
 
-If the debug symbols are present *before* the crash occurs, the crash report may (?) include things like a `Stacktrace`. Otherwise you can oepn the core dump with `
+If the debug symbols are present *before* the crash occurs, the crash report may (?) include things like a `Stacktrace`. Otherwise you can oepn the core dump with `gdb`, as above.
 
 See also https://askubuntu.com/questions/966407/where-do-i-find-the-core-dump-in-ubuntu-16-04lts#:~:text=In%20Ubuntu%20the%20core%20dumps,or%20sudo%20service%20apport%20start%20.
 
